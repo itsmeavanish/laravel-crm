@@ -7,20 +7,20 @@
         <a href="{{ route('admin.dashboard.index') }}">
             @if ($logo = core()->getConfigData('general.general.admin_logo.logo_image'))
                 <img
-                    class="h-10"
+                    class="h-6"
                     src="{{ Storage::url($logo) }}"
                     alt="{{ config('app.name') }}"
                 />
             @else
                 <img
-                    class="h-10 max-sm:hidden"
+                    class="h-6 max-sm:hidden"
                     src="{{ request()->cookie('dark_mode') ? vite()->asset('images/dark-logo.svg') : vite()->asset('images/logo.svg') }}"
                     id="logo-image"
                     alt="{{ config('app.name') }}"
                 />
 
                 <img
-                    class="h-10 sm:hidden"
+                    class="h-6 sm:hidden"
                     src="{{ request()->cookie('dark_mode') ? vite()->asset('images/mobile-dark-logo.svg') : vite()->asset('images/mobile-light-logo.svg') }}"
                     id="logo-image"
                     alt="{{ config('app.name') }}"
@@ -42,15 +42,15 @@
             <!-- Mega Search Bar -->
             @include('admin::components.layouts.header.mobile.mega-search')
         </div>
-        
-        <!-- Dark mode -->
-        <v-dark>
+
+        <!-- Dark mode - Hidden -->
+        {{-- <v-dark>
             <div class="flex">
                 <span
                     class="{{ request()->cookie('dark_mode') ? 'icon-light' : 'icon-dark' }} p-1.5 rounded-md text-2xl cursor-pointer transition-all hover:bg-gray-100 dark:hover:bg-gray-950"
                 ></span>
             </div>
-        </v-dark>
+        </v-dark> --}}
 
         <div class="md:hidden">
             <!-- Quick Creation Bar -->

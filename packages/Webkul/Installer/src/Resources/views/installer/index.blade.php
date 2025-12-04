@@ -129,8 +129,8 @@
                     <div class="m-auto grid h-[100vh] max-w-[362px] items-end">
                         <div class="grid gap-4">
                             <img
-                                src="{{ vite()->asset('images/krayin-logo.svg', 'installer') }}"
-                                alt="@lang('installer::app.installer.index.krayin-logo')"
+                                src="{{ vite()->asset('images/prossima-logo.svg', 'installer') }}"
+                                alt="@lang('installer::app.installer.index.prossima-logo')"
                             >
 
                             <div class="grid gap-1.5">
@@ -256,7 +256,7 @@
                         <p class="mb-6 w-full place-self-end text-left">
                             <a
                                 class="bg-white text-brandColor underline"
-                                href="https://krayincrm.com/"
+                                href="https://www.prossimatech.com/"
                                 target="_blank"
                             >
                                 @lang('installer::app.installer.index.krayin')
@@ -1020,14 +1020,14 @@
 
                     <div class="flex items-center justify-between px-4 py-2.5">
                         <a
-                            href="https://forums.krayincrm.com/"
+                            href="https://forums.prossimatech.com/"
                             class="cursor-pointer text-xs font-semibold text-brandColor"
                         >
                             @lang('installer::app.installer.index.installation-completed.krayin-forums')
                         </a>
 
                         <a
-                            href="https://krayincrm.com/extensions/"
+                            href="https://www.prossimatech.com/extensions/"
                             class="cursor-pointer rounded-md border border-brandColor bg-white px-3 py-1.5 font-semibold text-brandColor hover:opacity-90"
                         >
                             @lang('installer::app.installer.index.installation-completed.explore-krayin-extensions')

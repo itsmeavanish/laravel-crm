@@ -19,7 +19,7 @@ class ImageCacheController
      *
      * @var string
      */
-    const KRAYIN_LOGO = 'https://updates.krayincrm.com/krayin.png';
+    const KRAYIN_LOGO = 'https://updates.prossimatech.com/krayin.png';
 
     /**
      * Get HTTP response of template applied image file

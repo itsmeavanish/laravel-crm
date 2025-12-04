@@ -1,5 +1,5 @@
 <p align="center">
-<a href="http://krayincrm.com"><img src="https://bagisto.com/wp-content/uploads/2021/06/bagisto-logo.png" alt="Total Downloads"></a>
+<a href="http://prossimatech.com"><img src="https://bagisto.com/wp-content/uploads/2021/06/bagisto-logo.png" alt="Total Downloads"></a>
 </p>
 
 <p align="center">
@@ -17,23 +17,23 @@
 2. [Documentation](#documentation)
 3. [Requirements](#requirements)
 4. [Installation & Configuration](#installation-and-configuration)
-4. [Docker Installation](https://devdocs.krayincrm.com/2.0/introduction/docker.html)
+4. [Docker Installation](https://devdocs.prossimatech.com/2.0/introduction/docker.html)
 5. [License](#license)
 6. [Security Vulnerabilities](#security-vulnerabilities)
 
 ### Introduction
 
-[Krayin CRM](https://krayincrm.com) is a hand tailored CRM framework built on some of the hottest opensource technologies
+[Krayin CRM](https://www.prossimatech.com) is a hand tailored CRM framework built on some of the hottest opensource technologies
 such as [Laravel](https://laravel.com) (a [PHP](https://secure.php.net/) framework) and [Vue.js](https://vuejs.org)
 a progressive Javascript framework.
 
 **Free & Opensource Laravel CRM solution for SMEs and Enterprises for complete customer lifecycle management.**
 
-**Read our documentation: [Krayin CRM Docs](https://devdocs.krayincrm.com/)**
+**Read our documentation: [Krayin CRM Docs](https://devdocs.prossimatech.com/)**
 
-**We also have a forum for any type of concerns, feature requests, or discussions. Please visit: [Krayin CRM Forums](https://forums.krayincrm.com/)**
+**We also have a forum for any type of concerns, feature requests, or discussions. Please visit: [Krayin CRM Forums](https://forums.prossimatech.com/)**
 
-# Visit our live [Demo](https://demo.krayincrm.com)
+# Visit our live [Demo](https://demo.prossimatech.com)
 
 <a href="javascript:void();">
     <img class="flag-img" src="https://raw.githubusercontent.com/krayin/temp-media/master/visit-our-live-demo.png" alt="Chinese" width="100%">
@@ -46,14 +46,14 @@ It packs in lots of features that will allow your E-Commerce business to scale i
 -   Custom Attributes.
 -   Built on Modular Approach.
 -   Email parsing via Sendgrid.
--   Check out [these features and more](https://krayincrm.com/features/).
+-   Check out [these features and more](https://www.prossimatech.com/features/).
 
 **For Developers**:
 Take advantage of two of the hottest frameworks used in this project -- Laravel and Vue.js -- both of which have been used in Krayin CRM.
 
 ### Documentation
 
-#### Krayin Documentation [https://devdocs.krayincrm.com](https://devdocs.krayincrm.com)
+#### Krayin Documentation [https://devdocs.prossimatech.com](https://devdocs.prossimatech.com)
 
 ### Requirements
 
@@ -112,19 +112,19 @@ password:admin123
 ```
 ### Krayin CRM Multi Tenant SaaS
 
-[Krayin CRM Multi Tenant SaaS](https://krayincrm.com/extensions/krayin-crm-multi-tenant-saas-extension/) Krayin Multitenant SaaS is a Laravel-based CRM solution that allows multiple businesses (tenants) to use a single application instance while keeping their data isolated and secure.
+[Krayin CRM Multi Tenant SaaS](https://www.prossimatech.com/extensions/krayin-crm-multi-tenant-saas-extension/) Krayin Multitenant SaaS is a Laravel-based CRM solution that allows multiple businesses (tenants) to use a single application instance while keeping their data isolated and secure.
 
 ![enter image description here](https://raw.githubusercontent.com/krayin/temp-media/master/krayin-saas.png)
 
 ### WhatsApp CRM Integration
 
-[Krayin CRM WhatsApp](https://krayincrm.com/extensions/krayin-crm-whatsapp-extension/) Extension enables the store administrator to generate leads via their WhatsApp number.
+[Krayin CRM WhatsApp](https://www.prossimatech.com/extensions/krayin-crm-whatsapp-extension/) Extension enables the store administrator to generate leads via their WhatsApp number.
 
 ![enter image description here](https://raw.githubusercontent.com/krayin/temp-media/master/krayin-crm-whatsapp-integration.png)
 
 ### VoIP CRM Integration
 
-[Krayin CRM VoIP](https://krayincrm.com/extensions/krayin-crm-voip/) extension allows the user to make Trunk calls over a broadband Internet connection and the user can also perform Inbound routes.
+[Krayin CRM VoIP](https://www.prossimatech.com/extensions/krayin-crm-voip/) extension allows the user to make Trunk calls over a broadband Internet connection and the user can also perform Inbound routes.
 
 ![enter image description here](https://raw.githubusercontent.com/krayin/temp-media/master/krayin-voip.png)
 
@@ -134,4 +134,4 @@ Krayin CRM is a fully open-source CRM framework which will always be free under 
 
 ### Security Vulnerabilities
 
-Please don't disclose security vulnerabilities publicly. If you find any security vulnerability in Krayin CRM then please email us: sales@krayincrm.com.
+Please don't disclose security vulnerabilities publicly. If you find any security vulnerability in Krayin CRM then please email us: sales@prossimatech.com.
